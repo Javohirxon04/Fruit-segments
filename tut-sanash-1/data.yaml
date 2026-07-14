@@ -1,0 +1,12 @@
+names:
+- tut
+nc: 1
+roboflow:
+  license: CC BY 4.0
+  project: tut-sanash
+  url: https://universe.roboflow.com/javohirxons-workspace/tut-sanash/dataset/1
+  version: 1
+  workspace: javohirxons-workspace
+test: c:/Users/user/Desktop/fruit_segmentation/tut-sanash-1/train/images
+train: c:/Users/user/Desktop/fruit_segmentation/tut-sanash-1/train/images
+val: c:/Users/user/Desktop/fruit_segmentation/tut-sanash-1/train/images

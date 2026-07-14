@@ -1,0 +1,7 @@
+path: C:/Users/user/Desktop/fruit_segmentation/data
+train: train/images
+val: val/images
+
+# Classlar
+names:
+  0: fruit
